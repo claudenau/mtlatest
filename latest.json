@@ -1,7 +1,7 @@
 {
-  "publishedAt": "2026-11-03T12:22:27Z",
+  "publishedAt": "2026-11-03T14:18:03Z",
   "versions": {
-    ".": "26.80.0",
+    ".": "26.81.0",
     "apps/hello/src/apps/canaux": "0.8.0",
     "apps/hello/src/apps/catalogue": "0.3.0",
     "apps/hello/src/apps/cockpit": "0.14.0",
@@ -9,7 +9,7 @@
     "apps/hello/src/apps/contact": "0.19.0",
     "apps/hello/src/apps/croquis": "0.4.1",
     "apps/hello/src/apps/demo-town": "0.3.0",
-    "apps/hello/src/apps/flux": "0.7.0",
+    "apps/hello/src/apps/flux": "0.8.0",
     "apps/hello/src/apps/patients": "0.3.0",
     "apps/hello/src/apps/projets": "0.7.0",
     "apps/hello/src/apps/smart-notes": "0.3.0",
