@@ -1,7 +1,7 @@
 {
-  "publishedAt": "2026-12-04T07:04:10Z",
+  "publishedAt": "2026-12-04T15:01:23Z",
   "versions": {
-    ".": "26.86.0",
+    ".": "26.87.0",
     "apps/hello/src/apps/canaux": "0.9.0",
     "apps/hello/src/apps/catalogue": "0.5.0",
     "apps/hello/src/apps/cockpit": "0.17.0",
